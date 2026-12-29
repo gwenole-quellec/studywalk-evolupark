@@ -111,5 +111,4 @@ For further details on artwork sources, adaptations, and licensing, see [assets/
 ## Acknowledgments
 This project was developed as part of the EvoluPark project, supported by the French National Research Agency (ANR) under grant [ANR-25-PESN-0005](https://doi.org/10.67599/ANR-25-PESN-0005).
 
-License (code): [BSD 3-Clause](LICENSE).
-License (artwork): [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+License (code): [MIT](LICENSE) — License (artwork): [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
