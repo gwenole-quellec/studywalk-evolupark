@@ -1,22 +1,24 @@
 <!-- SPDX-FileCopyrightText: 2026 Gwenolé Quellec -->
 <!-- SPDX-License-Identifier: MIT -->
 
-# EvoluPark – Patient Journey
+# StudyWalk – EvoluPark edition
 
-Python-based, YAML-driven animations explaining the **EvoluPark clinical study** and the patient journey.
+Python-based, YAML-driven animations helping patients understand what to expect when participating in a clinical study.
 
 ```text
     .-.       .-.       .-.
     (o)       (o)       (o)
-    /|\       \|/       /|\     Define the journey.
-     |         |         |      Animate the story.
+    /|\       \|/       /|\     Understand the study.
+     |         |         |      Know what comes next.
     / \       / >       < \
    [1]-------[2]-------[3]---->
 ```
 
-The project uses [`Manim` Community](https://www.manim.community/) for animation, SVG illustrations for characters and environments, and French text-to-speech narration generated with [Edge TTS](https://github.com/rany2/edge-tts) or [Piper TTS](https://github.com/OHF-voice/piper1-gpl).
+The project uses [Manim Community](https://www.manim.community/) for animation, SVG illustrations for characters and environments, and French text-to-speech narration generated with [Edge TTS](https://github.com/rany2/edge-tts) or [Piper TTS](https://github.com/OHF-voice/piper1-gpl).
 
 Each YAML scenario is rendered as a narrated MP4 video using a shared animation engine. The goal is to create and update educational sequences without writing scene-specific Python code.
+
+> This edition is tailored to EvoluPark, a longitudinal clinical study investigating the progression of Parkinson's disease, with dedicated characters, environments, and scenarios illustrating the patient journey.
 
 ## Getting started
 
@@ -67,7 +69,7 @@ The first synthesis of a narration requires an internet connection, either to do
 
 ## Creating a scenario
 
-EvoluPark separates shared configuration from scenario-specific content:
+StudyWalk separates shared configuration from scenario-specific content:
 
 - **`config/common.yaml`** defines the visual style, logo, voice synthesis settings (local Piper or remote Edge TTS), characters, poses, walking animation frames, furniture types, and spatial anchors.
 - **`scenarios/*.yaml`** defines the title and content of each animation, including its background, furniture instances, and ordered sequences of narrated actions.
