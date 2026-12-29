@@ -5,9 +5,14 @@
 
 Python-based, YAML-driven animations explaining the **EvoluPark clinical study** and the patient journey.
 
-<p align="center">
-  <img src="assets/logo/evolupark.png" width="220">
-</p>
+```text
+    .-.       .-.       .-.
+    (o)       (o)       (o)
+    /|\       \|/       /|\     Define the journey.
+     |         |         |      Animate the story.
+    / \       / >       < \
+   [1]-------[2]-------[3]---->
+```
 
 The project uses [`Manim` Community](https://www.manim.community/) for animation, SVG illustrations for characters and environments, and French text-to-speech narration generated with [Edge TTS](https://github.com/rany2/edge-tts) or [Piper TTS](https://github.com/OHF-voice/piper1-gpl).
 
@@ -94,17 +99,17 @@ The `native_facing` property specifies the original orientation of the artwork; 
 
 New activities, such as gait assessments, handwriting tests, and home questionnaires, can reuse the same engine as additional action types are implemented.
 
-## Credits and artwork licensing
+## Artwork
 
 This project uses two categories of illustrations:
 
-- **[Humaaans](https://www.humaaans.com/)** — created by **Pablo Stanley**. Used for characters, poses, and some background elements, with adaptations made in Figma. **License:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
-- **Original EvoluPark illustrations** — medical equipment, recording devices, furniture, and other scene objects created specifically for the project using AI-assisted image drafting, vectorization, and manual editing. **License:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Humaaans](https://www.humaaans.com/) — created by **Pablo Stanley**. Used for characters, poses, and some background elements, with adaptations made in Figma.
+- Original illustrations — medical equipment, recording devices, furniture, and other scene objects created specifically for the project using AI-assisted image drafting, vectorization, and manual editing.
 
 For further details on artwork sources, adaptations, and licensing, see [assets/CREDITS.md](assets/CREDITS.md).
 
-## License
+## Acknowledgments
+This project was developed as part of the EvoluPark project, supported by the French National Research Agency (ANR) under grant [ANR-25-PESN-0005](https://doi.org/10.67599/ANR-25-PESN-0005).
 
-The **original EvoluPark Python code, scripts and YAML scenarios** in this repository are released under the **MIT License** (see [`LICENSE`](LICENSE)), subject to the applicable ownership rights.
-
-**Third-party SVG illustrations are not relicensed under MIT.** Humaaans illustrations retain their CC0 status, including when recolored, rearranged or otherwise adapted for this project.
+License (code): [BSD 3-Clause](LICENSE).
+License (artwork): [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
